@@ -9,7 +9,7 @@ mirror：覆盖repository的镜像地址
 
 repository：实际上maven会从此repository对应的mirror对应的地址下载jar包
 
-server：私服的鉴权信息
+server：私服的鉴权信息 
 
 教程：[https://blog.csdn.net/qq_14947845/article/details/124765578](https://blog.csdn.net/qq_14947845/article/details/124765578)
 
