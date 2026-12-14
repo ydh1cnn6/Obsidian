@@ -1,5 +1,5 @@
 ---
-title: 笔记
+title: java题
 tags:
   - 笔记
   - 未命名
