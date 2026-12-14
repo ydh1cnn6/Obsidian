@@ -1,5 +1,5 @@
 ---
-title: 笔记
+title: 随机数Random
 tags:
   - 笔记
   - 未命名
@@ -32,3 +32,30 @@ SunHour: 0.0h
 Sunrise: 06:57 AM
 Sunset: 05:02 PM
 ---
+伪随机-根据seed创造随机数
+```java
+Random random = new Random(1);
+Random random1 = new Random(1);
+
+System.out.println(random.nextInt());//-1155869325
+System.out.println(random1.nextInt());//-1155869325
+```
+
+```java title="默认seed"
+private static final AtomicLong seedUniquifier  = new AtomicLong(8682522807148012L);
+
+public Random() {  
+    this(seedUniquifier() ^ System.nanoTime());  
+}
+
+//利用不断乘181783497276652981L，利用溢出
+private static long seedUniquifier() {  
+    // L'Ecuyer, "Tables of Linear Congruential Generators of  
+    // Different Sizes and Good Lattice Structure", 1999    for (;;) {  
+        long current = seedUniquifier.get();  
+        long next = current * 181783497276652981L;  
+        if (seedUniquifier.compareAndSet(current, next))  
+            return next;  
+    }  
+}
+```
