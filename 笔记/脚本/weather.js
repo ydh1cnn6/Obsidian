@@ -262,7 +262,7 @@ Humidity(%): ${currentWeather.humidity}
 WindSpeed: ${windLevelInfo.level}
 WindSpeedDesc: ${windLevelInfo.cnDescription}
 ##### Day
-TempRange(℃): ${weather.mintempC}-${weather.maxtempC}
+TempRange(℃): ${weather.mintempC}~${weather.maxtempC}
 SunHour: ${weather.sunHour}h
 Sunrise: ${astronomy.sunrise}
 Sunset: ${astronomy.sunset}`

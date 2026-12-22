@@ -22,6 +22,20 @@
           "width": "50%"
         }
       ]
+    },
+    "BigSea_算法_排序算法-md": {
+      "columns": [
+        {
+          "title": "分栏 1",
+          "content": "# 新分栏 1\nprivate static void sortQucik(int[] arr, int left, int right) {  \n    int start = left;  \n    int end = right;  \n    if (right <= left) {  \n        return;  \n    }  \n    int base = arr[left];  \n    while (left<right){  \n        while (left<right && arr[right]>=base){  \n            right--;  \n        }  \n        if (left<right){  \n            arr[left]=arr[right];  \n            left++;  \n        }  \n        while (left<right && arr[left]<base){  \n            left++;  \n        }  \n        if (left<right){  \n            arr[right]=arr[left];  \n            right--;  \n        }  \n    }  \n    arr[left]=base;  \n    sortQucik(arr,start,left-1);  \n    sortQucik(arr,left+1,end);  \n}\n",
+          "width": "50%"
+        },
+        {
+          "title": "分栏 2",
+          "content": "# 新分栏 2\n\n在这里输入你的内容，支持 **Markdown** 和代码高亮。\n\n点击分栏内容区域开始编辑。",
+          "width": "50%"
+        }
+      ]
     }
   }
 }
