@@ -13,3 +13,6 @@ stringRedisTemplate.opsForValue.setIfAbsent("aaa","1",expire,TimeUint.SECONDS)
 + <font style="color:rgb(36, 41, 47);background-color:rgb(244, 246, 248);">expire</font><font style="color:rgb(36, 41, 47);background-color:rgb(244, 246, 248);"> </font><font style="color:rgb(36, 41, 47);background-color:rgb(244, 246, 248);">是过期时间的具体数值。</font>
 + <font style="color:rgb(36, 41, 47);background-color:rgb(244, 246, 248);">TimeUnit.SECONDS</font><font style="color:rgb(36, 41, 47);background-color:rgb(244, 246, 248);"> 是过期时间的单位，这里表示以秒为单位。</font>
 
+
+
+[Redis 过期了，为什么内存还在？——Redis系列(十)-腾讯云开发者社区-腾讯云](https://cloud.tencent.cn/developer/article/2745969?from=15425&frompage=seopage#1)
