@@ -245,7 +245,9 @@ async function getWeather(result) {
 			
             const output_text = `
 ##### Current
-coordinates: [${lat}, ${lng}]
+coordinates: 
+  - ${lat}
+  - ${lng}
 IP: ${IP}
 IP归属地: ${ipCountryOrProv}
 IP归属城市: ${ipCity}
