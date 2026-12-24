@@ -15,7 +15,124 @@
       "visibleFields": [
         "file.basename",
         "file.ctime"
-      ]
+      ],
+      "layouts": {
+        "laptop": {
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 4
+        },
+        "mobile": {
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 4
+        }
+      }
+    },
+    {
+      "id": "ca7971b3-a6d1-42a5-a7b1-1e099e677e31",
+      "name": "View 1",
+      "type": "waterfall",
+      "layouts": {
+        "laptop": {
+          "x": 4,
+          "y": 0,
+          "w": 4,
+          "h": 4
+        },
+        "mobile": {
+          "x": 0,
+          "y": 4,
+          "w": 4,
+          "h": 4
+        }
+      }
+    },
+    {
+      "id": "58779ebd-39e4-4c7e-868c-42fe6846f1e6",
+      "name": "View 2",
+      "type": "gallery",
+      "layouts": {
+        "laptop": {
+          "x": 8,
+          "y": 0,
+          "w": 4,
+          "h": 4
+        },
+        "mobile": {
+          "x": 0,
+          "y": 8,
+          "w": 4,
+          "h": 4
+        }
+      }
+    },
+    {
+      "id": "8c44e521-f67b-4d57-9268-020785de1a8c",
+      "name": "View 3",
+      "type": "gantt",
+      "options": {
+        "startField": "file.ctime",
+        "zoom": "week",
+        "endField": "file.mtime",
+        "dynamicConditionColor": {
+          "rules": [
+            {
+              "id": "5d55f3f6-02c4-4ca7-9da6-fec2df8cbe3d",
+              "color": "green",
+              "filter": {
+                "id": "7891886f-bff0-4719-9d8f-da11a1cc59cb",
+                "type": "expression",
+                "expression": "tags.contains(\"未命名\")"
+              }
+            }
+          ]
+        }
+      },
+      "layouts": {
+        "laptop": {
+          "x": 12,
+          "y": 0,
+          "w": 7,
+          "h": 10
+        },
+        "mobile": {
+          "x": 0,
+          "y": 12,
+          "w": 4,
+          "h": 4
+        }
+      }
+    },
+    {
+      "id": "3a9c9c23-e85d-417f-9e77-69b420de0d45",
+      "name": "View 4",
+      "type": "charts",
+      "layouts": {
+        "laptop": {
+          "x": 16,
+          "y": 10,
+          "w": 4,
+          "h": 4
+        },
+        "mobile": {
+          "x": 0,
+          "y": 16,
+          "w": 4,
+          "h": 4
+        }
+      }
+    },
+    {
+      "id": "7f031c65-144f-4bc5-9fa4-b4c48ea2e3fa",
+      "name": "View 5",
+      "type": "button",
+      "actions": []
     }
-  ]
+  ],
+  "rootGroup": {
+    "type": "tabs"
+  }
 }

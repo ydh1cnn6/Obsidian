@@ -11,10 +11,186 @@
       "showShadow": false,
       "createAt": "2026-12-24T02:42:30.735Z",
       "updateAt": "2026-12-24T02:42:30.735Z",
-      "components": [],
+      "components": [
+        {
+          "componentId": "9faf1b9e-0e09-4651-95ca-abc119aac24d"
+        },
+        {
+          "componentId": "c23f0eae-df07-454a-b813-252a032e1b4a"
+        },
+        {
+          "componentId": "e0ffd853-85a0-429b-bd7e-1c17045ba7d4"
+        },
+        {
+          "componentId": "27d8bb0b-cb05-4d82-900d-9d2b5b9103de"
+        },
+        {
+          "componentId": "9f9f0110-72c8-44b9-a8a1-227e13c97de0"
+        },
+        {
+          "componentId": "dbedb475-7cd5-470e-9e3d-8403ec512852"
+        }
+      ],
       "layoutType": "tab",
       "locked": false,
       "layoutOptions": {}
+    },
+    {
+      "id": "9faf1b9e-0e09-4651-95ca-abc119aac24d",
+      "type": "markdown",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": false,
+      "showTitle": true,
+      "showShadow": false,
+      "createAt": "2026-12-24T07:49:18.003Z",
+      "updateAt": "2026-12-24T07:49:33.179Z",
+      "maxHeight": 300,
+      "contentAlign": "left",
+      "markdownsSource": "file",
+      "markdownValue": "261224_656980459@qq.com_components_license.md"
+    },
+    {
+      "id": "c23f0eae-df07-454a-b813-252a032e1b4a",
+      "type": "custom",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": false,
+      "showTitle": true,
+      "showShadow": false,
+      "createAt": "2026-12-24T07:49:46.276Z",
+      "updateAt": "2026-12-24T07:49:48.065Z",
+      "viewCode": "function App() {\n  const { getData, saveData } = useDataStorage();\n  const app = useObsidianApp();\n  const data = getData() || {};\n  const settings = data.settings || {};\n  const title = settings.title || \"Custom Component Sample\";\n  const count = data.count ?? 0;\n  \n  return (\n    <div className=\"sample--RootContainer\">\n      <h1>{title}</h1>\n      <p>{count}</p>\n      <div className=\"sample--ButtonContainer\">\n      <button onClick={() => saveData({ ...data, count: count + 1 })}>\n        +1\n      </button>\n      <button onClick={() => saveData({ ...data, count: count - 1 })}>\n        -1\n      </button>\n      </div>\n  </div>\n  );\n}",
+      "settingsCode": "function App() {\n    const { getData, saveData } = useDataStorage();\n    const data = getData() || {};\n    const settings = data.settings || {};\n    return <Settings>\n      <SettingInput \n        label=\"Title\"\n        value={settings.title || \"\"}\n        placeholder=\"Enter title\"\n        type=\"text\"\n        onChange={(e) => saveData({ ...data, settings: { ...settings, title: e.target.value } })}\n      />\n      <SettingDescription>Configure your custom component here.</SettingDescription>\n    </Settings>\n}",
+      "cssCode": "/* Add your styles here */\n.sample--RootContainer {\n  padding: 20px;\n  background-color: var(--background-primary-alt);\n  border-radius: var(--radius-m);\n}\n\n.sample--ButtonContainer {\n  display: flex;\n  gap: 10px;\n}\n",
+      "viewCompilation": null,
+      "settingsCompilation": null,
+      "data": {
+        "count": 0
+      }
+    },
+    {
+      "id": "e0ffd853-85a0-429b-bd7e-1c17045ba7d4",
+      "type": "attachments",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": false,
+      "showTitle": true,
+      "showShadow": false,
+      "createAt": "2026-12-24T07:50:18.971Z",
+      "updateAt": "2026-12-24T07:50:18.971Z",
+      "attachmentSource": "All",
+      "attachmentType": "Image",
+      "fileExensions": [],
+      "specifiedFilePath": "",
+      "sortField": "default",
+      "sortDirection": "asc"
+    },
+    {
+      "id": "27d8bb0b-cb05-4d82-900d-9d2b5b9103de",
+      "type": "timeLine",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": false,
+      "showTitle": true,
+      "showShadow": false,
+      "createAt": "2026-12-24T07:50:29.858Z",
+      "updateAt": "2026-12-24T07:50:29.858Z",
+      "filter": {
+        "id": "3838bf33-d95f-47d0-8232-984b249e3762",
+        "type": "group",
+        "operator": "and",
+        "conditions": []
+      },
+      "sort": {
+        "orders": []
+      },
+      "nodeCover": {
+        "type": "none"
+      },
+      "titleElement": {
+        "properties": []
+      },
+      "subtitleElement": {
+        "properties": []
+      }
+    },
+    {
+      "id": "9f9f0110-72c8-44b9-a8a1-227e13c97de0",
+      "type": "dataview",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": false,
+      "showTitle": true,
+      "showShadow": false,
+      "createAt": "2026-12-24T07:50:39.155Z",
+      "updateAt": "2026-12-24T07:50:39.155Z",
+      "query": "",
+      "queryType": "dataview",
+      "maxHeight": 300,
+      "dynamicParamComponents": []
+    },
+    {
+      "id": "dbedb475-7cd5-470e-9e3d-8403ec512852",
+      "type": "multi",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": false,
+      "showTitle": true,
+      "showShadow": false,
+      "createAt": "2026-12-24T07:55:49.410Z",
+      "updateAt": "2026-12-24T07:56:52.279Z",
+      "components": [
+        {
+          "componentId": "e3f77441-25c5-44a5-b259-e2e51c5af6e3"
+        },
+        {
+          "componentId": "7ecd46ce-af36-4f5d-9507-1cbb1617796f"
+        }
+      ],
+      "layoutType": "column",
+      "locked": false,
+      "layoutOptions": {}
+    },
+    {
+      "id": "e3f77441-25c5-44a5-b259-e2e51c5af6e3",
+      "type": "custom",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": false,
+      "showTitle": true,
+      "showShadow": false,
+      "createAt": "2026-12-24T07:56:37.028Z",
+      "updateAt": "2026-12-24T07:57:35.008Z",
+      "viewCode": "function App() {\n  const { getData, saveData } = useDataStorage();\n  const app = useObsidianApp();\n  const data = getData() || {};\n  const settings = data.settings || {};\n  const title = settings.title || \"Custom Component Sample\";\n  const count = data.count ?? 0;\n  \n  return (\n    <div className=\"sample--RootContainer\">\n      <h1>{title}</h1>\n      <p>{count}</p>\n      <div className=\"sample--ButtonContainer\">\n      <button onClick={() => saveData({ ...data, count: count + 1 })}>\n        +1\n      </button>\n      <button onClick={() => saveData({ ...data, count: count - 1 })}>\n        -1\n      </button>\n      </div>\n  </div>\n  );\n}",
+      "settingsCode": "function App() {\n    const { getData, saveData } = useDataStorage();\n    const data = getData() || {};\n    const settings = data.settings || {};\n    return <Settings>\n      <SettingInput \n        label=\"Title\"\n        value={settings.title || \"\"}\n        placeholder=\"Enter title\"\n        type=\"text\"\n        onChange={(e) => saveData({ ...data, settings: { ...settings, title: e.target.value } })}\n      />\n      <SettingDescription>Configure your custom component here.</SettingDescription>\n    </Settings>\n}",
+      "cssCode": "",
+      "viewCompilation": null,
+      "settingsCompilation": null
+    },
+    {
+      "id": "7ecd46ce-af36-4f5d-9507-1cbb1617796f",
+      "type": "custom",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": false,
+      "showTitle": true,
+      "showShadow": false,
+      "createAt": "2026-12-24T07:56:37.028Z",
+      "updateAt": "2026-12-24T07:56:37.028Z",
+      "viewCode": "function App() {\n  const { getData, saveData } = useDataStorage();\n  const app = useObsidianApp();\n  const data = getData() || {};\n  const settings = data.settings || {};\n  const title = settings.title || \"Custom Component Sample\";\n  const count = data.count ?? 0;\n  \n  return (\n    <div className=\"sample--RootContainer\">\n      <h1>{title}</h1>\n      <p>{count}</p>\n      <div className=\"sample--ButtonContainer\">\n      <button onClick={() => saveData({ ...data, count: count + 1 })}>\n        +1\n      </button>\n      <button onClick={() => saveData({ ...data, count: count - 1 })}>\n        -1\n      </button>\n      </div>\n  </div>\n  );\n}",
+      "settingsCode": "function App() {\n    const { getData, saveData } = useDataStorage();\n    const data = getData() || {};\n    const settings = data.settings || {};\n    return <Settings>\n      <SettingInput \n        label=\"Title\"\n        value={settings.title || \"\"}\n        placeholder=\"Enter title\"\n        type=\"text\"\n        onChange={(e) => saveData({ ...data, settings: { ...settings, title: e.target.value } })}\n      />\n      <SettingDescription>Configure your custom component here.</SettingDescription>\n    </Settings>\n}",
+      "cssCode": "/* Add your styles here */\n.sample--RootContainer {\n  padding: 20px;\n  background-color: var(--background-primary-alt);\n  border-radius: var(--radius-m);\n}\n\n.sample--ButtonContainer {\n  display: flex;\n  gap: 10px;\n}\n",
+      "viewCompilation": null,
+      "settingsCompilation": null
     }
   ],
   "rootComponentId": "16995287-302b-4f90-8b45-a9687d588449",
