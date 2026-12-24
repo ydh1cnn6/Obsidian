@@ -130,6 +130,11 @@
       "name": "View 5",
       "type": "button",
       "actions": []
+    },
+    {
+      "id": "4eae7755-d51b-4964-83a2-1b90cc6a45da",
+      "name": "View 6",
+      "type": "list"
     }
   ],
   "rootGroup": {
