@@ -1,0 +1,22 @@
+{
+  "components": [
+    {
+      "id": "16995287-302b-4f90-8b45-a9687d588449",
+      "type": "multi",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": false,
+      "showTitle": true,
+      "showShadow": false,
+      "createAt": "2026-12-24T02:42:30.735Z",
+      "updateAt": "2026-12-24T02:42:30.735Z",
+      "components": [],
+      "layoutType": "tab",
+      "locked": false,
+      "layoutOptions": {}
+    }
+  ],
+  "rootComponentId": "16995287-302b-4f90-8b45-a9687d588449",
+  "version": 3.1
+}

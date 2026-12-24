@@ -25,5 +25,8 @@
         "startField": "file.name"
       }
     }
-  ]
+  ],
+  "rootGroup": {
+    "type": "dashboard"
+  }
 }
