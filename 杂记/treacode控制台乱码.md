@@ -1,8 +1,6 @@
 ---
 title: treacode控制台乱码
-tags:
-  - 笔记
-  - treacode控制台乱码
+tags: [笔记, treacode控制台乱码]
 author: BigSea
 email: 2834637197@qq.com
 封面: ""
@@ -11,7 +9,7 @@ updateDate: 2026-09-11 13:16:52
 week: 第37周｜星期五
 icon: notebook-pen
 iconColor: orange
-coordinates: 32.05838, 118.79647
+coordinates: ["32.05838, 118.79647"]
 IP: 2409:8924:433:635:9c8e:4527:390c:99af
 IP归属地: 中国
 IP归属城市: 南京市
