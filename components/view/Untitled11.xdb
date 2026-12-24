@@ -1,0 +1,29 @@
+{
+  "fields": [
+    {
+      "name": "file.basename"
+    },
+    {
+      "name": "file.ctime"
+    }
+  ],
+  "views": [
+    {
+      "id": "default-table-view",
+      "name": "表格",
+      "type": "table",
+      "visibleFields": [
+        "file.basename",
+        "file.ctime"
+      ]
+    },
+    {
+      "id": "93773805-4a28-4e78-b6c2-2848f9cf31e7",
+      "name": "View 1",
+      "type": "gantt",
+      "options": {
+        "startField": "file.name"
+      }
+    }
+  ]
+}

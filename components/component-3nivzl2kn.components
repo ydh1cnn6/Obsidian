@@ -42,5 +42,6 @@
   ],
   "layoutType": "grid",
   "locked": false,
-  "layoutOptions": {}
+  "layoutOptions": {},
+  "version": 3.1
 }
